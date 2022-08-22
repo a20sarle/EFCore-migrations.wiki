@@ -3,7 +3,7 @@
 1. Create a first migration using one of the commands below depending on if you're using PMC or CLI.
 > Package manager Console                             | CLI                                        | Description
 > ------------------------------                      | -----------------------------------------  | ----------------------
-> `add-migration <migrationName>`                     | `dotnet ef migrations add <migrationName>` | Creates migration
+> `add-migration <migrationName>`                     | `dotnet ef migrations add <migrationName>` | Creates init migration
 
 2. Comment out all contents of the Up method in the migration.
 > ![image](https://user-images.githubusercontent.com/81631818/185893755-dcf1b9c9-2771-48d6-8de1-40836a0b548c.png)
