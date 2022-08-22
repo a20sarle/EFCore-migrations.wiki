@@ -5,7 +5,7 @@
 > ------------------------------                      | -----------------------------------------  | ----------------------
 > `add-migration <migrationName>`                     | `dotnet ef migrations add <migrationName>` | Creates migration
 
-2. Remove all contents of the Up method in the migration.
+2. Comment out all contents of the Up method in the migration.
 > ![image](https://user-images.githubusercontent.com/81631818/185893755-dcf1b9c9-2771-48d6-8de1-40836a0b548c.png)
 
 3. Update the database using the command below
