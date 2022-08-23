@@ -5,9 +5,11 @@
 # Install using Studio Package Manager Console
 > Go to: Tools > NuGet Package Manager > Package Manager Console > run the commands below <br>
 > `Install-Package Microsoft.EntityframeworkCore.Tools` <br>
-> `Install-Package Microsoft.EntityframeworkCore.SqlServer`
+> `Install-Package Microsoft.EntityframeworkCore.SqlServer` <br>
+> More information: https://docs.microsoft.com/en-us/ef/core/cli/powershell
 
 # Install using .NET Core CLI
 > Go to: Tools > NuGet Package Manager > Package Manager Console > run the commands below <br>
 > `dotnet tool install --global dotnet-ef` <br>
 > `dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
+> More information: https://docs.microsoft.com/en-us/ef/core/cli/powershell
