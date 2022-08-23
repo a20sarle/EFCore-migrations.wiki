@@ -1,5 +1,3 @@
-
-# Modify database, examples
 Afer each modification one will want to first run `add-migration` and check that the autocreated migration snapshots (only) cover the new changes, and then run `update-database` to transcribe the changes from the snapshots to the database.
 
 ## Add new field in table [#b7aa95f](https://github.com/a20sarle/EntityFrameworkExample/commit/b7aa95f507e6717d8affd88bf140709d7741ad30) 
