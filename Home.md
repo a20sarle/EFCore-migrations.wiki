@@ -1,6 +1,6 @@
 Welcome to the EntityFrameworkExample wiki!
 
-## Summary of Commands
+## Summary of Commands used when working with EF Core migrations
 
 Package manager Console                             | CLI                                        | Description
 ------------------------------                      | -----------------------------------------  | ----------------------
