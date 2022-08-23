@@ -1,9 +1,8 @@
 Afer each modification one will want to first run `add-migration` and check that the auto-created migration snapshots (only) cover the new changes, and then run `update-database` to transcribe the changes from the snapshots to the database.
 
 ## Requirements for updating database schema using migrations
-- Check that the database has the table "__EFMigrationsHistory". This is a table which stores all the migrations.
-- Make sure you have installed the EF Core command-line tools.
-- See wiki page: https://github.com/a20sarle/EntityFrameworkExample/wiki/Installing-the-tools-to-start-working-with-EF-Core-migrations for both of the above.
+- Check that the database has the table "__EFMigrationsHistory". This is a table which stores all the migrations. See wiki page: https://github.com/a20sarle/EntityFrameworkExample/wiki/Init-EF-Core-migrations-and-the-_EFMigrationshistory-table.
+- Make sure you have installed the EF Core command-line tools. See wiki page: https://github.com/a20sarle/EntityFrameworkExample/wiki/Installing-the-tools-to-start-working-with-EF-Core-migrations.
 
 ## Add new field in table [#b7aa95f](https://github.com/a20sarle/EntityFrameworkExample/commit/b7aa95f507e6717d8affd88bf140709d7741ad30) 
 Add to model
