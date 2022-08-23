@@ -1,5 +1,13 @@
 Welcome to the EntityFrameworkExample wiki!
 
+## Warnings
+- ~~```context.Database.Migrate();``` must be used in the builder / Startup.cs file.~~  Don't use ```context.Database.Migrate();```, fails silently. ```EnsureCreated()``` does not create the database based on the migration history and therefore it doesn't let the database to be updated using migrations [1].
+
+[1]: https://stackoverflow.com/questions/38238043/how-and-where-to-call-database-ensurecreated-and-database-migrate
+
+## Where to start
+1. 
+
 ## Summary of Commands used when working with EF Core migrations
 
 Package manager Console                             | CLI                                        | Description
