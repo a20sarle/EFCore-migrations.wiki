@@ -12,3 +12,6 @@ Package manager Console                             | CLI                       
 `update-database -migration 0`                      | ?                                          | Reset and empty the database (all data and tables will be lost). To                                                                                                    get a completely new start all tables in the database needs to be                                                                                                      dropped and the migrations folder in the project needs to be                                                                                                            deleted.
 `Script-Migration`                                  | `dotnet ef migrations script`              | --
 
+
+## Other resources
+Add _EFMigrationsHistory file: https://www.entityframeworktutorial.net/efcore/entity-framework-core-migration.aspx
