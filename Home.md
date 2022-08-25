@@ -6,7 +6,10 @@ Welcome to the EntityFrameworkExample wiki!
 [1]: https://stackoverflow.com/questions/38238043/how-and-where-to-call-database-ensurecreated-and-database-migrate
 
 ## Where to start
-1. 
+1. Install the tools (https://github.com/a20sarle/EntityFrameworkExample/wiki/Installing-the-tools-to-start-working-with-EF-Core-migrations)
+2. Init migrations (https://github.com/a20sarle/EntityFrameworkExample/wiki/Init-EF-Core-migrations-and-the-_EFMigrationshistory-table)
+3. How to update the db schema (https://github.com/a20sarle/EntityFrameworkExample/wiki/Updating-the-db-schema-using-migrations-(examples))
+4. How to deploy to production (https://github.com/a20sarle/EntityFrameworkExample/wiki/EF-Core-SQL-Script-migrations:-production-deployment)
 
 ## Summary of Commands used when working with EF Core migrations
 
